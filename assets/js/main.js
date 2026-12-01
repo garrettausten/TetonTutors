@@ -41,3 +41,15 @@ document.querySelectorAll('video[data-hls]').forEach((v) => {
     document.head.appendChild(s);
   });
 });
+
+// Respect "reduce motion": show the still image instead of the moving hero video
+if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.hero-video').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); });
+}
+
+// Only one dropdown open at a time: hovering a menu closes any other that was opened by a click
+document.querySelectorAll('.has-dropdown').forEach((li) => {
+  li.addEventListener('mouseenter', () => {
+    document.querySelectorAll('.has-dropdown.open').forEach((x) => { if (x !== li) x.classList.remove('open'); });
+  });
+});
