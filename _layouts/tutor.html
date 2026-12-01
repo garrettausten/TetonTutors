@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<section class="section tutor-page">
+  <div class="container">
+    <h1 class="hl center">{{ page.name | upcase }}</h1>
+    <div class="tutor-grid">
+      <div class="tutor-text">
+        {{ content }}
+        <p class="back"><a href="{{ site.baseurl }}/meet-our-tutors">&larr; Meet all of our tutors</a></p>
+      </div>
+      <div class="tutor-photo"><img src="{{ page.photo }}" alt="{{ page.name }}, Teton Tutors tutor"></div>
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"{{ page.name }}","jobTitle":"Tutor","worksFor":{"@type":"EducationalOrganization","name":"Teton Tutors"},"image":"{{ page.photo }}","url":"{{ site.url }}/{{ page.slug }}"}
+</script>

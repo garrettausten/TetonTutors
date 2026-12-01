@@ -1,0 +1,22 @@
+---
+layout: default
+title: Meet Our Tutors
+description: Meet the Teton Tutors team in Jackson, Wyoming. Our tutors cover reading, math, science, languages, test prep, college counseling, and more.
+permalink: /meet-our-tutors
+---
+{% comment %} This grid builds itself from the files in _tutors. To hide a tutor, set listed: false in their file. To reorder, change order. {% endcomment %}
+<section class="section">
+  <div class="container">
+    <h1 class="hl center">Meet Our Tutors</h1>
+    <div class="tutor-cards">
+      {% assign tutors = site.tutors | where: "listed", true | sort: "order" %}
+      {% for t in tutors %}
+      <a class="tutor-card" href="{{ t.url | relative_url }}">
+        <img src="{{ t.photo }}?format=500w" alt="{{ t.name }}, Teton Tutors tutor" loading="lazy">
+        <h2>{{ t.name }}</h2>
+        <span class="read">Read Bio</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

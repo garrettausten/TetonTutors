@@ -1,0 +1,25 @@
+title: Teton Tutors
+description: Teton Tutors offers expert tutoring in Jackson, WY, including reading intervention, test prep, math, science, languages, and executive function coaching for K–12 students.
+url: https://www.tetontutors.org
+# While the site is a preview at garrettausten.github.io/TetonTutors, baseurl is set.
+# At launch on tetontutors.org, change it to "".
+baseurl: "/TetonTutors"
+
+email: garrett.austen@tetontutors.org
+phone: (307) 200-8928
+phone_link: "3072008928"
+address_line1: 62 Redmond St
+address_line2: Jackson, WY 83001
+radacad_url: https://www.radicalmindsacademy.org/
+apply_url: https://tetontutors.teachworks.com/form/teton-tutors-application
+tutor_apply_url: https://tetontutors.teachworks.com/form/teachworks-onboarding
+img: https://images.squarespace-cdn.com/content/v1/65d112bc896e2c4efa9922e0
+
+collections:
+  tutors:
+    output: true
+    permalink: /:name
+
+exclude:
+  - CLAUDE.md
+  - README.md

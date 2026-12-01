@@ -1,0 +1,17 @@
+# The main menu. Edit this file to add, remove, or rename menu items.
+- title: Classes and Clubs
+  url: "https://www.radicalmindsacademy.org/"
+- title: ACT & SAT Test Prep
+  url: /act-sat-test-prep
+- title: About Us
+  children:
+    - { title: Our Approach, url: /our-approach }
+    - { title: Meet Our Tutors, url: /meet-our-tutors }
+    - { title: About Our L3C Status, url: /about-our-l3c-status }
+- title: Services
+  children:
+    - { title: Tutoring, url: /tutoringservices }
+    - { title: Online & Remote Tutoring, url: /onlineandremotetutoring }
+    - { title: Homeschool Services, url: "https://www.radicalmindsacademy.org" }
+    - { title: Application, url: /application }
+    - { title: College Counseling, url: /college-counseling }

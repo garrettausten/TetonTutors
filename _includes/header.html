@@ -1,0 +1,30 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ site.baseurl }}/" aria-label="Teton Tutors home">
+      <img src="{{ site.img }}/23740fe8-e033-4e35-9791-0cd2f90b6205/Artboard+1.png?format=300w" alt="Teton Tutors lightbulb and mountains logo">
+      <span>Teton Tutors</span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span><span class="sr">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        {% for item in site.data.nav %}
+          {% if item.children %}
+          <li class="has-dropdown">
+            <button class="dropdown-toggle" aria-expanded="false">{{ item.title }}<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor"/></svg></button>
+            <ul class="dropdown">
+              {% for child in item.children %}
+              <li><a href="{% unless child.url contains '://' %}{{ site.baseurl }}{% endunless %}{{ child.url }}">{{ child.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </li>
+          {% else %}
+          <li><a href="{% unless item.url contains '://' %}{{ site.baseurl }}{% endunless %}{{ item.url }}">{{ item.title }}</a></li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+      <a class="btn btn-yellow header-cta" href="{{ site.radacad_url }}">Visit RadAcad!</a>
+    </nav>
+  </div>
+</header>

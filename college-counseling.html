@@ -1,0 +1,238 @@
+---
+layout: page
+title: "College Counseling"
+description: "College counseling in Jackson Hole and online. College lists, essays, Common App, and deadlines — with a counselor who has read applications professionally."
+permalink: /college-counseling
+---
+<section class="sq theme-white">
+<div class="container">
+<div class="band band-full">
+<div class="custom-code">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600&display=swap');
+
+  .tt-cc {
+    --tt-black: #212124;
+    --tt-yellow: #fad475;
+    --tt-navy: #29334a;
+    --tt-grey: #666e75;
+    --tt-rule: #E6E4E0;
+    --tt-head: 'Zilla Slab', Georgia, serif;
+    --tt-body: 'proxima-nova', 'Proxima Nova', 'Montserrat', -apple-system, sans-serif;
+    max-width: 1000px; margin: 0 auto;
+    font-family: var(--tt-body); color: var(--tt-black);
+  }
+
+  .tt-hero { max-width: 720px; margin: 0 0 4rem; }
+  .tt-eyebrow {
+    font-family: var(--tt-head); font-size: .8rem; letter-spacing: .2em;
+    text-transform: uppercase; color: var(--tt-grey); margin: 0 0 .9rem;
+  }
+  .tt-h1 {
+    font-family: var(--tt-head); font-weight: 600; font-size: 2.9rem;
+    letter-spacing: .04em; text-transform: uppercase; line-height: 1.1; margin: 0 0 1.5rem;
+  }
+  .tt-hero p { font-size: 1.18rem; line-height: 1.7; margin: 0 0 1.2rem; }
+  .tt-hero p:last-child { margin-bottom: 0; }
+
+  .tt-h2 {
+    font-family: var(--tt-head); font-weight: 500; font-size: 1rem;
+    letter-spacing: .16em; text-transform: uppercase;
+    margin: 0 0 2rem; padding-bottom: .85rem; border-bottom: 3px solid var(--tt-yellow);
+  }
+
+  .tt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 3rem; margin: 0 0 4rem; }
+  .tt-item h4 {
+    font-family: var(--tt-head); font-weight: 600; font-size: 1.12rem;
+    margin: 0 0 .45rem; letter-spacing: .02em;
+  }
+  .tt-item p { font-size: 1rem; line-height: 1.6; color: var(--tt-grey); margin: 0; }
+
+  .tt-timeline { list-style: none; margin: 0 0 4rem; padding: 0; }
+  .tt-timeline li {
+    display: flex; gap: 1.5rem; padding: 1.1rem 0;
+    border-bottom: 1px solid var(--tt-rule); font-size: 1.02rem; line-height: 1.6;
+  }
+  .tt-timeline li:first-child { border-top: 1px solid var(--tt-rule); }
+  .tt-when {
+    flex: 0 0 9rem; font-family: var(--tt-head); font-weight: 600;
+    letter-spacing: .04em; text-transform: uppercase; font-size: .92rem; padding-top: .12rem;
+  }
+
+  .tt-counselor {
+    display: flex; gap: 2.5rem; align-items: flex-start;
+    background: #FAF9F7; border-top: 3px solid var(--tt-yellow);
+    padding: 2.5rem; margin: 0 0 4rem;
+  }
+  .tt-photo { flex: 0 0 220px; }
+  .tt-photo img { width: 100%; display: block; }
+  .tt-counselor-body { flex: 1; }
+  .tt-name {
+    font-family: var(--tt-head); font-weight: 600; font-size: 1.75rem;
+    letter-spacing: .04em; text-transform: uppercase; margin: 0 0 .3rem;
+  }
+  .tt-role {
+    font-size: .85rem; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--tt-grey); margin: 0 0 1.25rem;
+  }
+  .tt-counselor-body p { font-size: 1.02rem; line-height: 1.7; margin: 0 0 1.1rem; }
+  .tt-creds { list-style: none; margin: 1.25rem 0 0; padding: 0; }
+  .tt-creds li {
+    position: relative; padding-left: 1.5rem; margin-bottom: .55rem;
+    font-size: .96rem; line-height: 1.5;
+  }
+  .tt-creds li::before {
+    content: ""; position: absolute; left: 0; top: .48rem;
+    width: 7px; height: 7px; background: var(--tt-yellow); border-radius: 50%;
+  }
+
+  .tt-cta {
+    text-align: center; background: var(--tt-black);
+    padding: 3rem 1.5rem; margin: 0;
+  }
+  .tt-cta-head {
+    font-family: var(--tt-head); font-weight: 600; font-size: 1.6rem;
+    letter-spacing: .04em; color: #fff; margin: 0 0 .8rem;
+  }
+  .tt-cta-sub {
+    font-size: 1.02rem; color: #C9C7C2; line-height: 1.6;
+    margin: 0 auto 2rem; max-width: 34rem;
+  }
+  .tt-btn {
+    display: inline-block; padding: 1.1rem 2.75rem;
+    background: var(--tt-yellow); color: var(--tt-black) !important;
+    text-decoration: none !important; font-family: var(--tt-head); font-weight: 500;
+    font-size: 1rem; letter-spacing: .12em; text-transform: uppercase;
+    transition: opacity .2s ease;
+  }
+  .tt-btn:hover { opacity: .82; }
+  .tt-cta-note { font-size: .9rem; color: #9B9994; margin: 1.2rem 0 0; }
+  .tt-cta-note a { color: var(--tt-yellow); text-decoration: underline; text-underline-offset: 2px; }
+
+  @media (max-width: 767px) {
+    .tt-h1 { font-size: 2.1rem; }
+    .tt-hero p { font-size: 1.06rem; }
+    .tt-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+    .tt-timeline li { flex-direction: column; gap: .3rem; }
+    .tt-when { flex: none; }
+    .tt-counselor { flex-direction: column; padding: 1.75rem; gap: 1.75rem; }
+    .tt-photo { flex: none; width: 100%; max-width: 260px; }
+    .tt-cta { padding: 2.25rem 1.25rem; }
+    .tt-btn { display: block; padding: 1.1rem 1.5rem; }
+  }
+</style>
+<div class="tt-cc">
+<div class="tt-hero">
+<p class="tt-eyebrow">Services</p>
+<h1 class="tt-h1">College Counseling</h1>
+<p>
+      Applying to college has gotten more confusing, not less. We give students structure,
+      deadlines that don't sneak up on them, and honest feedback from someone who has read
+      applications professionally.
+    </p>
+<p>
+      We work with students in Jackson Hole in person and with families anywhere online.
+    </p>
+</div>
+<h2 class="tt-h2">What We Do</h2>
+<div class="tt-grid">
+<div class="tt-item">
+<h4>Building the College List</h4>
+<p>A realistic list of schools where your student can get in, afford it, and actually be happy.</p>
+</div>
+<div class="tt-item">
+<h4>The Personal Statement</h4>
+<p>Finding the real story and helping them tell it in their own voice, not a formula.</p>
+</div>
+<div class="tt-item">
+<h4>Supplemental Essays</h4>
+<p>The "why us" essays that most students rush. Often where applications are won or lost.</p>
+</div>
+<div class="tt-item">
+<h4>Common App and Logistics</h4>
+<p>Accounts, deadlines, recommendations, transcripts. The parts that quietly go wrong.</p>
+</div>
+<div class="tt-item">
+<h4>Admissions Strategy</h4>
+<p>Early decision, early action, or regular. What each choice actually costs you.</p>
+</div>
+<div class="tt-item">
+<h4>Structure and Accountability</h4>
+<p>Regular meetings so the work happens over months instead of one panicked weekend.</p>
+</div>
+</div>
+<h2 class="tt-h2">When to Start</h2>
+<ul class="tt-timeline">
+<li><span class="tt-when">Sophomore Year</span><span>Course planning and a first conversation about direction. Low pressure, but it makes junior year easier.</span></li>
+<li><span class="tt-when">Junior Fall</span><span>Testing plan, activities, and early thinking about what kind of school fits.</span></li>
+<li><span class="tt-when">Junior Spring</span><span>College list takes shape. Visits get planned. Essay brainstorming begins.</span></li>
+<li><span class="tt-when">Summer</span><span>The best time to write. Draft the personal statement before senior year starts.</span></li>
+<li><span class="tt-when">Senior Fall</span><span>Supplements, applications, and deadlines. We keep it organized.</span></li>
+</ul>
+<p style="font-size:1.02rem;line-height:1.7;margin:-2.5rem 0 4rem;color:#666e75;">
+    Starting late is still worth it. We regularly pick up seniors in the fall and get them across the line.
+  </p>
+<h2 class="tt-h2">Your Counselor</h2>
+<div class="tt-counselor">
+<div class="tt-photo">
+<img alt="Monica, college counselor at Teton Tutors" src="https://images.squarespace-cdn.com/content/v1/65d112bc896e2c4efa9922e0/edd6aa48-b21a-4f9e-9d73-e5571b98571c/SACKETTJOEY_TetonTutors_Portraits_Feb13.2026-3.jpg?format=750w"/>
+</div>
+<div class="tt-counselor-body">
+<h3 class="tt-name">Monica</h3>
+<p class="tt-role">College Counselor</p>
+<p>
+        Monica has read applications from the other side of the desk. She's worked in boarding
+        school admissions and served as an application reader for a large research university,
+        so she knows what actually helps a student stand out.
+      </p>
+<p>
+        She believes strong applications grow out of self-knowledge and honest storytelling.
+        As a mother of two daughters, she also understands the questions and occasional worries
+        families have as their kids prepare for what's next.
+      </p>
+<ul class="tt-creds">
+<li>20+ years teaching and counseling in public and private schools</li>
+<li>Former boarding school admissions and university application reader</li>
+<li>Taught in the United States, Norway, Germany, and the United Kingdom</li>
+<li>BA in Philosophy and Religion; MA in Global and International Education</li>
+<li>Currently pursuing a second Master's in Character Education</li>
+</ul>
+</div>
+</div>
+<div class="tt-cta">
+<p class="tt-cta-head">Start with a conversation</p>
+<p class="tt-cta-sub">
+      Tell us where your student is and where they're hoping to go. We'll figure out
+      whether this is the right fit before anyone commits to anything.
+    </p>
+<a class="tt-btn" href="https://tetontutors.teachworks.com/form/teton-tutors-application">
+      Start Your Application
+    </a>
+<p class="tt-cta-note">Or call <a href="tel:3072008928">(307) 200-8928</a> to talk first.</p>
+</div>
+</div>
+
+<style class="transform-vars">
+    .fe-block-yui_3_17_2_1_1787617395643_4291 {
+      --opacity: 100%;
+      --translate-x: 0px;
+      --translate-y: 0px;
+      --rotation: 0deg;
+      --scale-x: 100%;
+      --scale-y: 100%;
+      --skew-x: 0deg;
+      --skew-y: 0deg;
+      --origin-x: 50%;
+      --origin-y: 50%;
+      --block-transform: none;
+
+      opacity: var(--opacity, 1);
+      transform: var(--block-transform);
+      transform-origin: var(--origin-x) var(--origin-y);
+    }
+  </style><style class="transform-overrides-vars">
+</style>
+</div>
+</div>
+</div>
+</section>
