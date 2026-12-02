@@ -9,7 +9,7 @@ layout: default
         {{ content }}
         <p class="back"><a href="{{ site.baseurl }}/meet-our-tutors">&larr; Meet all of our tutors</a></p>
       </div>
-      <div class="tutor-photo"><img src="{{ page.photo }}" alt="{{ page.name }}, Teton Tutors tutor"></div>
+      <div class="tutor-photo">{% if page.photo != "" %}<img src="{{ page.photo }}" alt="{{ page.name }}, Teton Tutors tutor">{% else %}<span class="no-photo" aria-hidden="true">{{ page.name | slice: 0 }}</span>{% endif %}</div>
     </div>
   </div>
 </section>

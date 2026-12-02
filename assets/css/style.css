@@ -352,3 +352,7 @@ h1, h2, h3, h4 { font-weight: 300; letter-spacing: .06em; }
   .dropdown::before { content: ""; position: absolute; left: 0; right: 0; top: -38px; height: 38px; }
   .site-nav:has(.has-dropdown:hover) .has-dropdown.open:not(:hover) .dropdown { display: none; }
 }
+
+/* Tutors without a photo yet show their first initial */
+.no-photo { display: grid; place-items: center; width: 100%; aspect-ratio: 4/5; background: var(--yellow); border-radius: 14px; font-family: var(--head); font-size: 5rem; color: #222; }
+.tutor-photo .no-photo { border: 34px solid #222; border-radius: 4px; }
