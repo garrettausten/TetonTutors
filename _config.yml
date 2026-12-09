@@ -13,7 +13,9 @@ address_line2: Jackson, WY 83001
 radacad_url: https://www.radicalmindsacademy.org/
 apply_url: https://tetontutors.teachworks.com/form/teton-tutors-application
 tutor_apply_url: https://tetontutors.teachworks.com/form/teachworks-onboarding
-img: https://images.squarespace-cdn.com/content/v1/65d112bc896e2c4efa9922e0
+# Images live in the repository at assets/img. In a page, reference them as
+# {{ site.baseurl }}/assets/img/<filename>. In front matter, write the plain
+# path /assets/img/<filename>, because Jekyll does not read Liquid in YAML.
 
 collections:
   tutors:

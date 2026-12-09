@@ -9,10 +9,10 @@ layout: default
         {{ content }}
         <p class="back"><a href="{{ site.baseurl }}/meet-our-tutors">&larr; Meet all of our tutors</a></p>
       </div>
-      <div class="tutor-photo">{% if page.photo != "" %}<img src="{{ page.photo }}" alt="{{ page.name }}, Teton Tutors tutor">{% else %}<span class="no-photo" aria-hidden="true">{{ page.name | slice: 0 }}</span>{% endif %}</div>
+      <div class="tutor-photo">{% if page.photo != "" %}<img src="{{ site.baseurl }}{{ page.photo }}" alt="{{ page.name }}, Teton Tutors tutor">{% else %}<span class="no-photo" aria-hidden="true">{{ page.name | slice: 0 }}</span>{% endif %}</div>
     </div>
   </div>
 </section>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"{{ page.name }}","jobTitle":"Tutor","worksFor":{"@type":"EducationalOrganization","name":"Teton Tutors"},"image":"{{ page.photo }}","url":"{{ site.url }}/{{ page.slug }}"}
+{"@context":"https://schema.org","@type":"Person","name":"{{ page.name }}","jobTitle":"Tutor","worksFor":{"@type":"EducationalOrganization","name":"Teton Tutors"},"image":"{{ site.url }}{{ site.baseurl }}{{ page.photo }}","url":"{{ site.url }}/{{ page.slug }}"}
 </script>
