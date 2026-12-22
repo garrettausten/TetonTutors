@@ -31,6 +31,7 @@ Staff edit it by asking Claude. Read this whole file before changing anything.
 ## Google and old addresses
 
 - `redirects/` holds one small file for each old address that Google or parents may still use. Each one sends people to the right page. If a page ever has to move, add a file there for its old address. Don't delete these.
+- The words in the browser tab and in Google's blue link come from `title`. A few pages also have `seo_title`, which is the longer title Google already knows from the old site. Don't change a `seo_title` without asking Garrett.
 - `sitemap.xml` and `robots.txt` build themselves. New pages are added automatically.
 - While `baseurl` is set, every page tells Google to skip it, because this is only the preview. At launch, `baseurl` becomes `""` and that turns off by itself. Check that no page says `noindex` after launch.
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != "Home" %}{{ page.title }} — {% endif %}Teton Tutors | Jackson, WY | Tutoring &amp; Test Prep</title>
+  <title>{% if page.title == "Home" %}Teton Tutors | Jackson, WY | Tutoring &amp; Test Prep{% else %}{{ page.seo_title | default: page.title }} — Teton Tutors | Jackson, WY | Tutoring{% endif %}</title>
   {% assign blurb = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
   <meta name="description" content="{{ blurb | truncate: 300 | escape_once }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
