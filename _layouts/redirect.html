@@ -1,0 +1,11 @@
+{%- if page.to contains "://" -%}{%- assign go = page.to -%}{%- assign canon = page.to -%}{%- else -%}{%- capture go -%}{{ site.baseurl }}{{ page.to }}{%- endcapture -%}{%- capture canon -%}{{ site.url }}{{ page.to }}{%- endcapture -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ site.title }}</title>
+  <link rel="canonical" href="{{ canon }}">
+  <meta http-equiv="refresh" content="0; url={{ go }}">
+</head>
+<body><p>This page has moved. <a href="{{ go }}">Go to the new page.</a></p></body>
+</html>

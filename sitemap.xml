@@ -1,0 +1,8 @@
+---
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{% for p in site.pages %}{% if p.layout == "page" or p.layout == "default" %}{% unless p.url == "/404.html" %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc></url>{% endunless %}{% endif %}{% endfor %}{% for t in site.tutors %}{% if t.listed %}
+  <url><loc>{{ site.url }}{{ t.url }}</loc></url>{% endif %}{% endfor %}
+</urlset>

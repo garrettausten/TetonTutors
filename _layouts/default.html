@@ -4,7 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title and page.title != "Home" %}{{ page.title }} — {% endif %}Teton Tutors | Jackson, WY | Tutoring &amp; Test Prep</title>
-  <meta name="description" content="{{ page.description | default: site.description }}">
+  {% assign blurb = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace %}
+  <meta name="description" content="{{ blurb | truncate: 300 | escape_once }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {%- if site.baseurl != "" %}
+  <!-- This is the preview site. Google is told to skip it until baseurl is changed to "" at launch. -->
+  <meta name="robots" content="noindex">
+  {%- endif %}
   <meta property="og:title" content="{{ page.title | default: site.title }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -28,6 +28,12 @@ Staff edit it by asking Claude. Read this whole file before changing anything.
 5. Change only what was asked.
 6. Club and class sign-ups go through LogPose: `https://app.logpose.live/enroll/teton-tutors`.
 
+## Google and old addresses
+
+- `redirects/` holds one small file for each old address that Google or parents may still use. Each one sends people to the right page. If a page ever has to move, add a file there for its old address. Don't delete these.
+- `sitemap.xml` and `robots.txt` build themselves. New pages are added automatically.
+- While `baseurl` is set, every page tells Google to skip it, because this is only the preview. At launch, `baseurl` becomes `""` and that turns off by itself. Check that no page says `noindex` after launch.
+
 ## Voice
 
 The site should sound like Garrett wrote it. A parent should believe he did.
